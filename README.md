@@ -1,4 +1,4 @@
-> This repo is published from [holistics/anfra's skills/](https://github.com/holistics/anfra/tree/1bade5efe5f3185de0ee7e53dc0176bc66aa3364/skills), at anfra 0.26.0. Changes go there; this repo is overwritten on each release.
+> This repo is published from [holistics/anfra's skills/](https://github.com/holistics/anfra/tree/17030eed7d0a88f10bdde8cbd158071c27e66c85/skills), at anfra 0.27.0. Changes go there; this repo is overwritten on each release.
 
 # anfra skills
 
