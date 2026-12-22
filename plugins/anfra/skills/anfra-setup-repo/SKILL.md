@@ -22,6 +22,13 @@ If it is missing, install it, then call it by the path the installer prints if i
 curl -fsSL https://raw.githubusercontent.com/holistics/anfra/main/install.sh | bash
 ```
 
+On Windows (x64), install it from PowerShell instead. It goes to
+`%USERPROFILE%\.anfra\bin\anfra.exe`:
+
+```powershell
+irm https://raw.githubusercontent.com/holistics/anfra/main/install.ps1 | iex
+```
+
 Ask before installing. Reuse a working CLI rather than upgrading it unless the user asks
 (`anfra update`).
 
@@ -173,4 +180,4 @@ never committed or published, and `anfra status` lists what it sets.
 * [](../anfra-publish/) — publish to an org, and pull what others published.
 
 ---
-anfra skills 0.27.0
+anfra skills 0.28.0

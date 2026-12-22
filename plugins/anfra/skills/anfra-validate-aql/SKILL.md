@@ -14,6 +14,16 @@ anfra query validate --dataset <uname> '<query>'
 cat query.aql | anfra query validate --dataset <uname>
 ```
 
+In PowerShell on Windows, pipe the query in rather than passing it as an argument, and set UTF-8
+first: Windows PowerShell drops the `"` inside an argument, and sends text that isn't ASCII as `?`.
+
+```powershell
+[Console]::OutputEncoding = $OutputEncoding = [Text.UTF8Encoding]::new($false)
+@'
+<query>
+'@ | anfra query validate --dataset <uname>
+```
+
 It prints the diagnostics, each with its line and column; it exits 1 when any is
 an error.
 
@@ -27,4 +37,4 @@ Use [](../anfra-aql/) (syntax, functions, gotchas) and [](../anfra-write-aql/) (
 write correct AQL and to fix whatever validation reports.
 
 ---
-anfra skills 0.27.0
+anfra skills 0.28.0
