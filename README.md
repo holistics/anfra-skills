@@ -1,4 +1,4 @@
-> This repo is published from [holistics/anfra's skills/](https://github.com/holistics/anfra/tree/48041ac3d34baa53194cd5549b94f55cc2d71e3a/skills), at anfra 0.28.0. Changes go there; this repo is overwritten on each release.
+> This repo is published from [holistics/anfra's skills/](https://github.com/holistics/anfra/tree/cc7b0bf8a989afd03a4ffcf512e0f170e5402fb2/skills), at anfra 0.29.0. Changes go there; this repo is overwritten on each release.
 
 # anfra skills
 
@@ -153,6 +153,7 @@ Develop analytics with Anfra.
 | `anfra-build-data-app` | Build a Data App (one HTML file in `apps/`) on the repo's datasets, and check it in `anfra serve`. |
 | `anfra-publish` | Publish the repo to its org, and pull what others published to it, resolving conflicts. |
 | `anfra-read-logs` | Read anfra's log to find out why something went wrong: the query cache, a sidecar, a Data App's errors. |
+| `anfra-observability` | Set up the repo's local observability stack, so each anfra command it runs is recorded. |
 | `anfra-docs` | Look up the anfra and AMQL docs, for what the other skills don't cover. |
 
 | Agent | What it does |
