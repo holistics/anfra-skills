@@ -92,4 +92,4 @@ user to start it with `ANFRA_SESSION_ID` set, such as `ANFRA_SESSION_ID=$(uuidge
 - `anfra experimental observability init --help`: what init writes.
 
 ---
-anfra skills 0.29.0
+anfra skills 0.30.0
